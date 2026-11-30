@@ -46,7 +46,7 @@ export default {
         s13: 'Il castello di Itter',
         s14: 'Gufi notturni',
         s15: 'In trappola',
-        s16: 'Il ponte di La Fière',
+        s16: 'Il ponte "La Fière"',
     },
 
     texts: {
@@ -297,6 +297,8 @@ export default {
         'cmp.cards.view.compared': 'Comparate',
         'cmp.cards.title': 'Carte',
         'cmp.deck.handDeck': 'Mazzo / Mano',
+        'cmp.deck.handDeckPlay': 'Mazzo / Mano / In gioco',
+        'cmp.deck.playTag': 'G',
         'cmp.setup.start': 'Iniziare',
         'cmp.setup.continue': 'Continua la partita salvata',
         'cmp.setup.code': 'Leggere un codice di partita',
@@ -322,6 +324,8 @@ export default {
         'cmp.menu.undo': 'Rifare',
         'cmp.menu.check': 'Verifica la tua tavola',
         'cmp.menu.cards': 'Carte: {view}',
+        'cmp.menu.detailOn': 'Dettaglio delle carte: sì',
+        'cmp.menu.detailOff': 'Dettaglio delle carte: no',
         'cmp.menu.code': 'Codice',
         'cmp.menu.codeCopied': 'Codice di partita copiato.',
         'cmp.menu.log': 'Registro',
@@ -451,5 +455,11 @@ export default {
         'cmp.end.draw': 'Pareggio',
         'cmp.end.again': 'Nuova partita',
         'cmp.confirmExit': 'La partita è stata salvata: puoi riprenderla dalla schermata iniziale.',
+        'cmp.setup.mountPromo': 'Allestisci lo scenario {n} con il relativo foglio (uno scenario promozionale gratuito di Osprey Games): disponi tessere, segnalini e marcatori come indicato su questa mappa.',
+        'cmp.setup.paradrop': 'Non ancora posizionati: {units}. All\'inizio della partita, atterrano col paracadute nei punti indicati dai dadi.',
+        'cmp.setup.coalition': '{side}: la sua squadra C utilizza segnalini e carte dei tedeschi.',
+        'cmp.g.paradropBot': '{unit} atterra con il paracadute su {tile} (dadi: {rolls}). Posizionala lì.',
+        'cmp.g.paradropYou': 'La tua unità {unit} atterra con il paracadute sulla tessera mappa {tile} (l\'app tira i dadi: {rolls}). Posizionala lì.',
+        'cmp.g.paradropMarker': 'Metti un segnalino «esplorato» del {side} anche sulla {tile}.',
     },
 };
